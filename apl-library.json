@@ -1,0 +1,20 @@
+{
+  "name": "onepiece_lang",
+  "package": "onepiece-lang",
+  "version": "1.0.0",
+  "title": "مكتبة onepiece_lang — مكتبة onepiece_interpreter للغة APL للغة APL",
+  "description": "مكتبة onepiece_interpreter للغة APL. كلمات عربية للغة APL تلف حزمة onepiece_interpreter.",
+  "entry": "onepiece_lang_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "onepiece-lang"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "onepiece_lang"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-onepiece_lang"
+}
